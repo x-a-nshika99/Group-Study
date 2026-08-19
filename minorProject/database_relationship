@@ -1,0 +1,25 @@
+USERS
+  │
+  │ 1:N
+  ▼
+GROUP_MEMBERS
+  │
+  │ N:1
+  ▼
+STUDY_GROUPS
+  │
+  │ 1:N
+  ▼
+STUDY_SESSIONS
+  │
+  │ 1:N
+  ▼
+SESSION_ATTENDANCE
+
+
+
+STUDY_GROUPS
+      │
+      │
+      ▼
+GROUP_ACTIVITY

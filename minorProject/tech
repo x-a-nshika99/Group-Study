@@ -1,0 +1,43 @@
+                         USER
+                           │
+                           ▼
+              ┌────────────────────────┐
+              │        FRONTEND        │
+              │                        │
+              │       Next.js          │
+              │        React           │
+              │      TypeScript        │
+              │     Tailwind CSS       │
+              │      shadcn/ui         │
+              └───────────┬────────────┘
+                          │
+                    Axios / REST API
+                          │
+                          ▼
+              ┌────────────────────────┐
+              │         BACKEND        │
+              │                        │
+              │          Java          │
+              │      Spring Boot       │
+              │      Spring Web        │
+              │    Spring Security     │
+              │         JWT            │
+              │        BCrypt          │
+              └───────────┬────────────┘
+                          │
+                   Spring Data JPA
+                          │
+                       Hibernate
+                          │
+                          ▼
+              ┌────────────────────────┐
+              │          MySQL         │
+              │                        │
+              │ Users                  │
+              │ Subjects               │
+              │ Study Groups           │
+              │ Group Members          │
+              │ Sessions               │
+              │ Attendance             │
+              │ Activities             │
+              └────────────────────────┘
